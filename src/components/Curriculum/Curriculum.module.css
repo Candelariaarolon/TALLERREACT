@@ -1,0 +1,50 @@
+/* Curriculum.module.css */
+
+/* Fondo y tipografía global para todo el curriculum */
+.curriculum {
+  background-color: #12173f;
+  color: #f5f5f5;
+  font-family: 'Roboto', sans-serif;
+
+}
+
+
+/* Estilo para los títulos de secciones */
+.curriculum h2, .curriculum h3, .curriculum h4 {
+  color: #d7d6fd;
+  text-align: center;
+  
+}
+
+/* Tarjetas tipo Paper */
+.curriculumPaper {
+
+  background-color: #1c1f4f;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+  
+}
+
+
+/* Botones comunes */
+.curriculumButton {
+  background-color: #6f6f86;
+  color: #fff;
+  font-weight: 500;
+}
+
+.curriculumButton:hover {
+  background-color: #d4dbdd;
+  color: #12173f;
+}
+
+/* Avatar redondo */
+.curriculumAvatar {
+  width: 120px;
+  height: 120px;
+  
+  border: 3px solid #6f6f86;
+}
+
+
+

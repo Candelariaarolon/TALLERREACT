@@ -1,0 +1,59 @@
+
+
+
+.bg-video {
+  margin-top: 0 !important;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  left: 0px;
+  right: 0px;
+}
+
+/* Capa que va por encima del video */
+.hero-overlay {
+  margin-top: 0 !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centra verticalmente */
+  align-items: center; /* centra horizontalmente */
+  background: rgba(0, 0, 0, 0.4); /* un leve oscurecimiento del fondo */
+  text-align: center;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.hero-overlay p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+/* Botón login */
+.login-btn {
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #00b4d8;
+  color: white;
+}

@@ -1,0 +1,48 @@
+
+
+.Navbar {
+  position: fixed;       /* 🔹 se mantiene fija arriba */
+  top: 0;                /* 🔹 anclada al borde superior */
+  left: 0;
+  width: 100%;           /* 🔹 ocupa todo el ancho */
+  height: 60px;          /* 🔹 altura de la barra */
+  background-color: #565d7c; /* 🔹 color de fondo */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  z-index: 1000;         /* 🔹 queda por encima del contenido */
+}
+
+.OutletContainer {
+  margin-top: 70px;      /* 🔹 deja espacio debajo del navbar */
+  padding: 20px;
+}
+
+.BarItem {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    width: 250px;
+    border-bottom: #4b4b52 1px solid;
+    display: flex;
+    justify-content: center;
+    padding: 12px 0px;
+}
+
+.BarItem:hover {
+    background-color: hsl(240, 26%, 38%);
+    color: white;
+    cursor: pointer;
+}
+
+.OutletContainer {
+    grid-column: 2 / 3;
+    padding: 16px;
+}
+
+.Selected {
+    background-color: #3c3c6d;
+    color: white;
+    cursor: pointer;
+}
