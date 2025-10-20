@@ -1,0 +1,44 @@
+/* src/components/Curriculum/Curriculum.module.css */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bgVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  color: rgb(244, 242, 250);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  padding: 2rem 1rem;
+  font-family: 'Alfa Slab One', serif;
+  text-align: center;
+}
+
+.heroContent h1 {
+  font-style: italic;
+  font-size: 6rem;
+  font-weight: normal;
+  margin: 0;
+}
+
+.heroContent p {
+  font-size: 3.5rem;
+  margin: 0.5rem 0;
+}
+
+/* ...resto de tu CSS */
